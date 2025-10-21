@@ -1,0 +1,159 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.16 Chrome/132.0.6834.196 Electron/34.2.0 Safari/537.36" version="26.0.16">
+  <diagram name="Roadmap Gantt" id="0">
+    <mxGraphModel dx="2603" dy="1915" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Roadmap «Будущее 2.0» - Диаграмма Ганта (12 месяцев)" style="text;align=center;verticalAlign=top;fontSize=20;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry y="-20" width="1240" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mh1" value="1" style="text;align=center;verticalAlign=middle;strokeColor=default;" parent="1" vertex="1">
+          <mxGeometry x="50" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sep1" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="200" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep2" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="280" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep3" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="360" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep4" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="440" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep5" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="520" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep6" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="600" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep7" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="680" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep8" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="760" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep9" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="840" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep10" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="920" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep11" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="1000" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="sep12" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1">
+          <mxGeometry x="1080" y="80" width="1" height="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="laneE0" value="Этап 0 - Подготовка" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;container=0;" parent="1" vertex="1">
+          <mxGeometry x="20" y="60" width="1830" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="E0_task_2" value="Включение &lt;span data-end=&quot;441&quot; data-start=&quot;416&quot;&gt;Kafka Schema&lt;/span&gt;&lt;span data-end=&quot;441&quot; data-start=&quot;416&quot;&gt; Registry&lt;/span&gt; и правил эволюции схем" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE0" vertex="1">
+          <mxGeometry x="30" y="90" width="150" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E0_task_1" value="«Cкелет» платформы (Camel/Kafka/S3/Flink)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE0" vertex="1">
+          <mxGeometry x="30" y="20" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-19" value="Запуск &lt;span data-end=&quot;518&quot; data-start=&quot;497&quot;&gt;De-ID/Токенизация&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" vertex="1" parent="laneE0">
+          <mxGeometry x="30" y="150" width="300" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="laneE1" value="Этап 1 - Промежуточное состояние" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;container=0;" parent="1" vertex="1">
+          <mxGeometry x="20" y="300" width="1830" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="E1_task_1" value="Выделение доменов, подключение их к платформе&amp;nbsp;&lt;span style=&quot;&quot; data-end=&quot;1387&quot; data-start=&quot;1371&quot;&gt;MDM/Согласия&lt;/span&gt;, &lt;span style=&quot;&quot; data-end=&quot;1414&quot; data-start=&quot;1389&quot;&gt;Биллинг/доходный цикл&lt;/span&gt;, &lt;span style=&quot;&quot; data-end=&quot;1434&quot; data-start=&quot;1416&quot;&gt;Финтех-платежи&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE1" vertex="1">
+          <mxGeometry x="180" y="10" width="450" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E1_task_2" value="Flink upserts -&amp;gt; ClickHouse" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE1" vertex="1">
+          <mxGeometry x="180" y="60" width="450" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="E1_task_3" value="Базовые &lt;span data-end=&quot;1805&quot; data-start=&quot;1789&quot;&gt;Data Quality&lt;/span&gt;-проверки во Flink" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE1" vertex="1">
+          <mxGeometry x="340" y="160" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="E1_task_4" value="Power BI -&amp;gt; ClickHouse" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE1" vertex="1">
+          <mxGeometry x="340" y="210" width="290" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-25" value="Superset/Portal mvp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" vertex="1" parent="laneE1">
+          <mxGeometry x="340" y="110" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="laneE2" value="Этап 2 - Расширение доменов и партнёры" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;container=0;" parent="1" vertex="1">
+          <mxGeometry x="20" y="560" width="1830" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="E2_task_1" value="Онбординг доменов &lt;span style=&quot;&quot; data-end=&quot;2497&quot; data-start=&quot;2473&quot;&gt;Клинические операции&lt;/span&gt; (без PHI), &lt;span style=&quot;&quot; data-end=&quot;2531&quot; data-start=&quot;2509&quot;&gt;Инвентарь и активы&lt;/span&gt;, &lt;span style=&quot;&quot; data-end=&quot;2552&quot; data-start=&quot;2533&quot;&gt;Кредитный домен&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE2" vertex="1">
+          <mxGeometry x="630" y="10" width="450" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E2_task_3" value="Витрины для кредитного конвейера" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE2" vertex="1">
+          <mxGeometry x="630" y="120" width="300" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="E2_task_2" value="Подключение партнёров через camel -&amp;gt; kafka -&amp;gt; Flink -&amp;gt; CH" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE2" vertex="1">
+          <mxGeometry x="630" y="70" width="450" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="laneE3" value="Этап 3 - Метрики и качество" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;connectable=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="30" y="850" width="1820" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="E3_task_1" value="Включение &lt;span style=&quot;&quot; data-end=&quot;3606&quot; data-start=&quot;3583&quot;&gt;Семантического слоя&lt;/span&gt; для ключевых KPI (LTV, AR, конверсия, просрочка) с использованием Superset/Портала" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE3" vertex="1">
+          <mxGeometry x="920" y="20" width="550" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="E3_task_2" value="CI/CD для данных" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE3" vertex="1">
+          <mxGeometry x="1080" y="120" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-26" value="Усиление &lt;span style=&quot;&quot; data-end=&quot;3718&quot; data-start=&quot;3702&quot;&gt;Data Quality (постоянная доработка по необходимости)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" vertex="1" parent="laneE3">
+          <mxGeometry x="1080" y="80" width="710" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-27" value="Расширение &lt;span style=&quot;&quot; data-end=&quot;3944&quot; data-start=&quot;3931&quot;&gt;ABAC/RBA&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" vertex="1" parent="laneE3">
+          <mxGeometry x="1080" y="160" width="150" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="laneE4" value="Этап 4 - Финальное состояние" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;swimlaneLine=1;swimlaneHead=1;connectable=1;container=0;" parent="1" vertex="1">
+          <mxGeometry x="20" y="1070" width="1830" height="210" as="geometry">
+            <mxRectangle x="20" y="1070" width="40" height="210" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E4_task_1" value="&lt;span style=&quot;&quot; data-end=&quot;4586&quot; data-start=&quot;4559&quot;&gt;Портал самообслуживания/superset&lt;/span&gt;: роли и делегирование доступа, алёрты по KPI, шаринг/экспорт, конструктор дашбордов для доменных пользователей." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE4" vertex="1">
+          <mxGeometry x="1020" y="20" width="780" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="E4_task_2" value="Оптимизация &lt;span style=&quot;&quot; data-end=&quot;4727&quot; data-start=&quot;4713&quot;&gt;ClickHouse&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE4" vertex="1">
+          <mxGeometry x="1100" y="70" width="236" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="E4_task_3" value="Масштабирование кластеров &lt;span style=&quot;&quot; data-end=&quot;4891&quot; data-start=&quot;4875&quot;&gt;Apache Flink&lt;/span&gt; и &lt;span style=&quot;&quot; data-end=&quot;4910&quot; data-start=&quot;4894&quot;&gt;Apache Kafka&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="laneE4" vertex="1">
+          <mxGeometry x="1160" y="110" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-28" value="Перенос оставшейся критичной отчётности &lt;span style=&quot;&quot; data-end=&quot;5006&quot; data-start=&quot;4994&quot;&gt;Power BI&lt;/span&gt; на ClickHouse" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" vertex="1" parent="laneE4">
+          <mxGeometry x="1530" y="138" width="270" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-2" value="2" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="200" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-3" value="3" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="350" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-4" value="4" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="500" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-5" value="5" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="650" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-6" value="6" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="800" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-7" value="7" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="950" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-9" value="8" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-10" value="9" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-11" value="10" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-12" value="11" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xUJ485y38VNVJKD9ihCe-13" value="12" style="text;align=center;verticalAlign=middle;strokeColor=default;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="40" width="150" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
