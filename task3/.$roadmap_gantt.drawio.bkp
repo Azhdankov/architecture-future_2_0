@@ -1,0 +1,163 @@
+<?xml version="1.0" ?>
+<mxfile host="app.diagrams.net" agent="python" version="24.7.7">
+  <diagram name="Roadmap Gantt">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Roadmap «Будущее 2.0» - Диаграмма Ганта (12 месяцев)" style="text;align=center;verticalAlign=top;fontSize=20;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="0" y="10" width="1240" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh1" value="1" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="200" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep1" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="200" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh2" value="2" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="280" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep2" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="280" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh3" value="3" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="360" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep3" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="360" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh4" value="4" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="440" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep4" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="440" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh5" value="5" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="520" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep5" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="520" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh6" value="6" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="600" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep6" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="600" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh7" value="7" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="680" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep7" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="680" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh8" value="8" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="760" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep8" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="760" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh9" value="9" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="840" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep9" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="840" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh10" value="10" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="920" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep10" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="920" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh11" value="11" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep11" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="1000" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="mh12" value="12" style="text;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="50" width="80" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="sep12" value="" style="shape=line;strokeWidth=1;strokeColor=#cccccc;" parent="1" vertex="0">
+          <mxGeometry x="1080" y="80" width="1" height="1180" as="geometry"/>
+        </mxCell>
+        <mxCell id="laneE0" value="Этап 0 - Подготовка" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;" parent="1" vertex="1">
+          <mxGeometry x="20" y="80" width="1200" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="E0_task_1" value="Platform skeleton (Camel/Kafka/S3/Flink/CH)
+Teams: Platform, SRE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="202" y="120" width="76" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E0_task_2" value="Schema Registry + Policies + De-ID MVP
+Teams: Platform, Security/Compliance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="202" y="160" width="76" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="laneE1" value="Этап 1 - Промежуточное состояние" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;" parent="1" vertex="1">
+          <mxGeometry x="20" y="300" width="1200" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="E1_task_1" value="Onboard MDM/Consents, RCM, Payments → Kafka
+Teams: Domains(MDM/RCM/Fintech), Platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="282" y="340" width="156" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E1_task_2" value="Flink upserts → ClickHouse; Superset/Portal pilot
+Teams: Platform, BI/Portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="282" y="380" width="156" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E1_task_3" value="Minimal DQ (freshness/dedup)
+Teams: Platform, BI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="362" y="420" width="76" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E1_task_4" value="Power BI → ClickHouse (2–3 key reports)
+Teams: BI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="362" y="460" width="76" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="laneE2" value="Этап 2 - Расширение доменов и партнёры" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;" parent="1" vertex="1">
+          <mxGeometry x="20" y="520" width="1200" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="E2_task_1" value="Onboard Clinical Ops (non-PHI), Inventory, Credit
+Teams: Domains, Platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="442" y="560" width="236" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E2_task_2" value="Partner electronics telemetry → Kafka → CH
+Teams: Integrations, Platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="522" y="600" width="156" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E2_task_3" value="Catalog/Lineage pilot (OpenMetadata/Amundsen)
+Teams: Platform, BI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="602" y="640" width="76" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="laneE3" value="Этап 3 - Метрики и качество" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;" parent="1" vertex="1">
+          <mxGeometry x="20" y="740" width="1200" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="E3_task_1" value="Semantic layer (KPI: LTV, AR, Conversion, DPD)
+Teams: BI, Domains" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="682" y="780" width="156" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E3_task_2" value="DQ++ in Flink + CI/CD data gates + ABAC expansion
+Teams: Platform, Security, BI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="682" y="820" width="236" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="laneE4" value="Этап 4 - Финальное состояние" style="swimlane;horizontal=0;startSize=30;rounded=0;fillColor=#f5f5f5;strokeColor=#888888;" parent="1" vertex="1">
+          <mxGeometry x="20" y="960" width="1200" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="E4_task_1" value="Portal full features (roles, alerts, sharing)
+Teams: Portal, Security, BI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="922" y="1000" width="236" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E4_task_2" value="ClickHouse optimizations + Scale Flink/Kafka
+Teams: Platform, SRE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="922" y="1040" width="236" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="E4_task_3" value="PBIs migration (remaining) + Certified datasets
+Teams: BI, Finance" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffd37f;strokeColor=#b97a00;" parent="1" vertex="1">
+          <mxGeometry x="922" y="1080" width="236" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend" value="Легенда:
+- Числа вверху - месяцы (1..12)
+- Полосы - задачи этапов E0..E4
+- Текст в полосе: задача + команды" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1f5fe;strokeColor=#0277bd;" parent="1" vertex="1">
+          <mxGeometry x="20" y="1210" width="820" height="70" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
